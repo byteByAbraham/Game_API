@@ -1,15 +1,14 @@
-// src/constants/theme.ts
 export const COLORS = {
-  primary: '#3B82F6', // Azul brillante
-  secondary: '#FBBF24', // Dorado
-  background: '#0F172A', // Azul muy oscuro (Fondo principal)
-  surface: '#1E293B', // Fondo de tarjetas
+  primary: '#3B82F6', 
+  secondary: '#FBBF24', 
+  background: '#0F172A', 
+  surface: '#1E293B', 
   white: '#FFFFFF',
   text: '#F8FAFC',
   textSecondary: '#94A3B8',
   border: '#334155',
-  elixir: '#D946EF', // Color para el elixir
-  // Colores de rareza
+  elixir: '#D946EF', 
+  
   common: '#94A3B8',
   rare: '#F59E0B',
   epic: '#A855F7',
